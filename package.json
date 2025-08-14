@@ -1,0 +1,28 @@
+{
+  "name": "blood-donation-platform",
+  "version": "1.0.0",
+  "description": "Real-Time Blood Shortage Alert and Donor Mobilization System",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "install-deps": "npm install && cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "blood-donation",
+    "emergency-alert",
+    "geolocation",
+    "real-time",
+    "mongodb",
+    "react",
+    "nodejs"
+  ],
+  "author": "Tech-o-thon Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
